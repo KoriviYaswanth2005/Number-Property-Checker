@@ -1,88 +1,65 @@
-# 🔢 Number Property Checker
+# Number Property Checker
 
-A simple and interactive **Number Property Checker** web application built using **HTML, CSS, and JavaScript**.  
-This project allows users to check different mathematical properties of numbers in a single interface.
+A simple, interactive **Number Property Checker** web app built with **HTML, CSS and JavaScript**, by **Yaswanth Infotech**. Enter a number or a year and check its mathematical properties on one page.
 
----
+## Features
 
-## 📌 Features
+The app checks whether a given number or year is:
 
-The application can check whether a given number or year is:
+- Odd or Even
+- Prime
+- Leap Year
+- Perfect Number
 
-- ✅ Odd or Even  
-- ✅ Prime Number  
-- ✅ Leap Year  
-- ✅ Perfect Number  
+Each check lives in its own JavaScript file, so the logic is easy to read and change.
 
-Each check is handled using separate JavaScript files for better modularity and clarity.
+## Technologies
 
----
+- **HTML5**: page structure
+- **CSS3**: styling and layout
+- **JavaScript (ES6)**: logic and interactivity
 
-## 🛠️ Technologies Used
-
-- **HTML5** – Structure of the webpage  
-- **CSS3** – Styling and layout  
-- **JavaScript (ES6)** – Logic and interactivity  
-
----
-
-## 📂 Project Structure
+## Project structure
 
 ```
-Number-Property-Checker/
-│
-├── index.html        # Main HTML file
-├── style.css         # Styling for the application
-├── OddEven.js        # Odd/Even number logic
-├── PrimeNo.js        # Prime number logic
-├── LeapYear.js       # Leap year logic
-├── PerfectNo.js      # Perfect number logic
-└── README.md         # Project documentation
+.
+├── index.html     # Main page with the input fields and buttons
+├── style.css      # Styling
+├── OddEven.js     # Odd/even check
+├── PrimeNo.js     # Prime check
+├── LeapYear.js    # Leap year check
+├── PerfectNo.js   # Perfect number check
+└── README.md
 ```
 
----
+## Running the app
 
-## 🚀 How to Run the Project
+No installation is needed.
 
-1. Download or clone the repository.
-2. Open the project folder.
-3. Double-click on **index.html**  
-   **OR**  
-   Open `index.html` in any modern web browser (Chrome, Edge, Firefox).
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KoriviYaswanth2005/Number-Property-Checker.git
+   ```
+2. Open `index.html` in a modern browser such as Chrome, Edge or Firefox.
 
-No additional setup or installation is required.
+## How it works
 
----
+- Enter a number or year in the input for the check you want.
+- Click the matching button. The script runs and shows the result on the page without reloading.
 
-## 🎯 How It Works
+## Learning outcomes
 
-- The user enters numbers or a year in the respective input fields.
-- Clicking the corresponding button runs JavaScript functions.
-- The result is displayed dynamically on the page without refreshing.
+- DOM manipulation
+- JavaScript functions and conditional logic
+- Organising code across several JavaScript files
+- Using CSS for layout and interaction
 
----
+## Credits
 
-## ✨ Learning Outcomes
+Maintained by **Yaswanth Infotech**.
 
-- Understanding DOM manipulation  
-- Using JavaScript functions and conditions  
-- Working with multiple JS files  
-- Applying CSS for layout and user interaction  
+This project is based on an original educational project by Vishali Seenivasan.
 
----
+## Licence
 
-## 🧑‍💻 Author
-
-**Vishali Seenivasan**  
-Frontend Developer | AI & ML Enthusiast  
-
----
-
-## 📜 License
-
-This project is created for **educational and learning purposes**.  
-You are free to modify and reuse it.
-
----
-
-⭐ If you find this project helpful, feel free to improve or extend it!
+Created for educational and learning purposes. You are free to modify and reuse it.
