@@ -58,7 +58,6 @@ No installation is needed.
 
 Maintained by **Yaswanth Infotech**.
 
-This project is based on an original educational project by Vishali Seenivasan.
 
 ## Licence
 
